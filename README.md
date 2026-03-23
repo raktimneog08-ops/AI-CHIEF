@@ -1,2 +1,14 @@
-# AI-CHIEF
-The central nervous system of your infrastructure—a tireless conductor harmonizing fragmented systems into seamless execution. Built with HTML, Python, and Google Gemini Flash 2.5, it navigates data fog like a master captain, predicting currents before they shift. Efficiency, orchestrated. Intelligence, unified.
+# Run
+
+
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r backend\requirements.txt
+python backend\server.py
+```
+
+Then open: `http://localhost:8000/`
+
+The browser asks for your Gemini API key. The backend forwards it to Gemini for this request only.
+
